@@ -625,6 +625,7 @@ type SendConfirmationCodeQuery struct {
 	IsAnonymousClient bool   `json:"isAnonymousClient"` // deprecated
 	To                string `json:"to,omitempty"`
 	Template          string `json:"template,omitempty"`
+	Channel           string `json:"channel,omitempty"`
 }
 
 type SendConfirmationCodeReply struct {
